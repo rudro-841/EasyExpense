@@ -1,0 +1,3 @@
+{"id":1,"name":"Faysal Ahmed Rudro","email":"rudro.841@gmail.com","password_hash":"$2y$12$Vba6U8lM8U\/qJ4M5Hh2TfuM9gre5KerDbDRZymNl20jnPH4.EL6PG"}
+{"id":2,"name":"sohan hossain","email":"hossain@gmail.com","password_hash":"$2y$12$lP7CLOXKqhJ0iPEUtxJ4Iuv1XHzPUC4m45PliyL.INaFRyR4NgDEK"}
+{"id":3,"name":"Test User","email":"test@example.com","password_hash":"$2y$12$dzVH\/aO4D9zVE2QfsXetNOtGo4I.vfix1A.w06j1VA0MiobBZzJua"}
